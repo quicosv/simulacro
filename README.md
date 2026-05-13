@@ -1,2 +1,2 @@
 # simulacro
-Siumularo de flujo de trbaajo.
+Siumularo de flujo de trabajo.
